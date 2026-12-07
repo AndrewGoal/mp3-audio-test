@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="短测",A 短音频一
+https://cdn.jsdelivr.net/gh/AndrewGoal/mp3-audio-test@main/short1.mp3
+#EXTINF:-1 group-title="短测",B 短音频二
+https://cdn.jsdelivr.net/gh/AndrewGoal/mp3-audio-test@main/short2.mp3
